@@ -1,0 +1,31 @@
+name: data-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pandas
+  - numpy
+  - polars
+  - matplotlib
+  - seaborn
+  - plotly
+  - scipy
+  - scikit-learn
+  - jupyterlab
+  - ipykernel
+  - pip
+  - pip:
+    - anthropic
+    - openai
+    - langchain
+    - langchain-anthropic
+    - torch
+    - transformers
+    - datasets
+    - pyarrow
+    - duckdb
+    - xgboost
+    - lightgbm
+    - shap
+    - optuna

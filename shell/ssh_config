@@ -1,0 +1,20 @@
+# Personal GitHub — github.com/CharlyMech
+Host github.com
+  HostName github.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/id_rsa
+  IdentitiesOnly yes
+
+# Esloogan GitHub account
+Host esloogan
+  HostName github.com
+  AddKeysToAgent yes
+  UseKeychain yes
+  IdentityFile ~/.ssh/slgn_rsa
+  IdentitiesOnly yes
+
+# Remote servers — add per machine below
+# Host my-server
+#   HostName <IP>
+#   User <username>

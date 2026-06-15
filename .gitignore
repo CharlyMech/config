@@ -1,0 +1,4 @@
+.DS_Store
+*.local
+conda/*.lock
+Brewfile.lock.json

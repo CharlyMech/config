@@ -1,0 +1,14 @@
+[user]
+	name = CharlyMech
+	email = sanchezreciocarlos99@gmail.com
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[core]
+	excludesfile = ~/.gitignore_global
+[alias]
+	lg = log --oneline --graph --decorate --all
+	st = status -sb
+	co = checkout
